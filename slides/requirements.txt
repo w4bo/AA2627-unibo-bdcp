@@ -11,7 +11,7 @@ pptx2md==2.0.6
 prov[dot]==3.3.1
 pydot==4.0.1
 pymongo==4.20.2
-scikit-learn==1.9.1
+scikit-learn==1.10.0
 scipy==1.18.1
 seaborn==0.13.2
 traitlets==5.16.1
