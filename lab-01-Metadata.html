@@ -239,7 +239,7 @@ Matteo Francia <br> DISI — University of Bologna <br> m.francia@unibo.it
 <section id="setup-library-versioning" class="title-slide slide level1 center">
 <h1>Setup (&amp; library versioning)</h1>
 <p>First of all, we need to setup the Python environment by installing and importing the necessary Python dependencies.</p>
-<div id="cell-4" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-19T17:57:24.948771Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-19T17:57:24.948609Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-19T17:57:29.596145Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-19T17:57:29.595351Z&quot;}}" data-outputid="cfb85ad7-1e21-4806-e457-682013a988b5" data-execution_count="1">
+<div id="cell-4" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-20T00:32:58.836635Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-20T00:32:58.836292Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-20T00:33:02.941515Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-20T00:33:02.940781Z&quot;}}" data-outputid="cfb85ad7-1e21-4806-e457-682013a988b5" data-execution_count="1">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb1"><pre class="sourceCode numberSource python number-lines"><code class="sourceCode python"><span id="cb1-1"><a href="" aria-label="1"></a><span class="op">!</span>pip install prov pydot</span>
@@ -278,6 +278,7 @@ Installing collected packages: pydot, prov
    <span class="ansi-bright-black-fg">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-green-fg">2/2</span> [prov]
 
 
+
 Successfully installed prov-3.3.1 pydot-4.0.1
 
 <span class="ansi-yellow-fg">WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.</span><span class="ansi-yellow-fg">
@@ -308,7 +309,7 @@ Successfully installed prov-3.3.1 pydot-4.0.1
 <section id="data-collection" class="title-slide slide level1 center">
 <h1>Data collection</h1>
 <p>Import the dataset. In this case, there is no need for ETL/integration since the dataset is ready for elaboration.</p>
-<div id="cell-7" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-19T17:57:29.597968Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-19T17:57:29.597714Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-19T17:57:29.978997Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-19T17:57:29.978276Z&quot;}}" data-outputid="f35e6b70-3545-446e-ce67-d62f2f81fb4b" data-execution_count="2">
+<div id="cell-7" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-20T00:33:02.943345Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-20T00:33:02.943079Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-20T00:33:03.156135Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-20T00:33:03.155547Z&quot;}}" data-outputid="f35e6b70-3545-446e-ce67-d62f2f81fb4b" data-execution_count="2">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb2"><pre class="sourceCode numberSource python number-lines"><code class="sourceCode python"><span id="cb2-1"><a href="" aria-label="1"></a>df <span class="op">=</span> pd.read_csv(<span class="st">"https://w4bo.github.io/AA2324-unibo-bigdataandcloudplatforms/housing.csv"</span>)</span>
@@ -501,7 +502,7 @@ Successfully installed prov-3.3.1 pydot-4.0.1
 
 <section id="profiling-schema" class="title-slide slide level1 center">
 <h1>Profiling: Schema</h1>
-<div id="cell-9" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-19T17:57:29.980810Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-19T17:57:29.980660Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-19T17:57:29.984024Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-19T17:57:29.983519Z&quot;}}" data-execution_count="3">
+<div id="cell-9" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-20T00:33:03.157683Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-20T00:33:03.157531Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-20T00:33:03.160530Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-20T00:33:03.160000Z&quot;}}" data-execution_count="3">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb3"><pre class="sourceCode numberSource python number-lines"><code class="sourceCode python"><span id="cb3-1"><a href="" aria-label="1"></a>df.columns</span></code></pre></div>
@@ -530,7 +531,7 @@ Successfully installed prov-3.3.1 pydot-4.0.1
 
 <section id="profiling-schema-1" class="title-slide slide level1 center">
 <h1>Profiling: Schema</h1>
-<div id="cell-12" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-19T17:57:29.985832Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-19T17:57:29.985689Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-19T17:57:29.992760Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-19T17:57:29.992033Z&quot;}}" data-outputid="ba0c0411-41df-44ff-9a89-4ecfcd40077c" data-execution_count="4">
+<div id="cell-12" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-20T00:33:03.161790Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-20T00:33:03.161659Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-20T00:33:03.168232Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-20T00:33:03.167649Z&quot;}}" data-outputid="ba0c0411-41df-44ff-9a89-4ecfcd40077c" data-execution_count="4">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb5"><pre class="sourceCode numberSource python number-lines"><code class="sourceCode python"><span id="cb5-1"><a href="" aria-label="1"></a>df.info()</span></code></pre></div>
@@ -559,7 +560,7 @@ memory usage: 1.6 MB</code></pre>
 
 <section id="profiling-distribution-and-statistics" class="title-slide slide level1 center">
 <h1>Profiling: Distribution and statistics</h1>
-<div id="cell-14" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-19T17:57:29.994281Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-19T17:57:29.993987Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-19T17:57:30.016175Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-19T17:57:30.015344Z&quot;}}" data-outputid="c70f48cf-1080-487a-922e-488b3252f5dd" data-execution_count="5">
+<div id="cell-14" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-20T00:33:03.169502Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-20T00:33:03.169283Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-20T00:33:03.188793Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-20T00:33:03.188238Z&quot;}}" data-outputid="c70f48cf-1080-487a-922e-488b3252f5dd" data-execution_count="5">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb7"><pre class="sourceCode numberSource python number-lines"><code class="sourceCode python"><span id="cb7-1"><a href="" aria-label="1"></a>df.describe(include<span class="op">=</span><span class="st">'all'</span>)</span></code></pre></div>
@@ -750,7 +751,7 @@ memory usage: 1.6 MB</code></pre>
 
 <section id="profiling-distribution" class="title-slide slide level1 center">
 <h1>Profiling: Distribution</h1>
-<div id="cell-16" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-19T17:57:30.017668Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-19T17:57:30.017527Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-19T17:57:30.651206Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-19T17:57:30.650300Z&quot;}}" data-outputid="3850aafe-7d6f-4c20-a0a9-e404780b524c" data-execution_count="6">
+<div id="cell-16" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-20T00:33:03.190077Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-20T00:33:03.189930Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-20T00:33:03.762172Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-20T00:33:03.761581Z&quot;}}" data-outputid="3850aafe-7d6f-4c20-a0a9-e404780b524c" data-execution_count="6">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb8"><pre class="sourceCode numberSource python number-lines"><code class="sourceCode python"><span id="cb8-1"><a href="" aria-label="1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
@@ -763,7 +764,7 @@ memory usage: 1.6 MB</code></pre>
 
 <section id="profiling-are-there-relationships-between-variables" class="title-slide slide level1 center">
 <h1>Profiling: are there relationships between variables?</h1>
-<div id="cell-18" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-19T17:57:30.652682Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-19T17:57:30.652532Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-19T17:57:32.824806Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-19T17:57:32.824072Z&quot;}}" data-outputid="04297e5d-6e1d-4b41-9964-05fdb55cf746" data-execution_count="7">
+<div id="cell-18" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-20T00:33:03.763867Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-20T00:33:03.763712Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-20T00:33:05.745817Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-20T00:33:05.745213Z&quot;}}" data-outputid="04297e5d-6e1d-4b41-9964-05fdb55cf746" data-execution_count="7">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb9"><pre class="sourceCode numberSource python number-lines"><code class="sourceCode python"><span id="cb9-1"><a href="" aria-label="1"></a>tmp <span class="op">=</span> df[[<span class="st">"median_income"</span>, <span class="st">"housing_median_age"</span>, <span class="st">"median_house_value"</span>, <span class="st">"households"</span>, <span class="st">"population"</span>, <span class="st">"total_rooms"</span>]]</span>
@@ -777,7 +778,7 @@ memory usage: 1.6 MB</code></pre>
 <section id="compression-memory-usage" class="title-slide slide level1 center">
 <h1>Compression: Memory usage</h1>
 <p>What if I change float64 to float32?</p>
-<div id="cell-20" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-19T17:57:32.828793Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-19T17:57:32.828620Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-19T17:57:32.838011Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-19T17:57:32.837328Z&quot;}}" data-outputid="2ab1a8d0-f625-43f6-9133-13cde54fcc4a" data-execution_count="8">
+<div id="cell-20" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-20T00:33:05.750269Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-20T00:33:05.750098Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-20T00:33:05.759428Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-20T00:33:05.758917Z&quot;}}" data-outputid="2ab1a8d0-f625-43f6-9133-13cde54fcc4a" data-execution_count="8">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb10"><pre class="sourceCode numberSource python number-lines"><code class="sourceCode python"><span id="cb10-1"><a href="" aria-label="1"></a>dff <span class="op">=</span> df.copy(deep<span class="op">=</span><span class="va">True</span>) <span class="co"># copy the dataframe</span></span>
@@ -810,7 +811,7 @@ memory usage: 887.0 KB</code></pre>
 <section id="compression-memory-usage-1" class="title-slide slide level1 center">
 <h1>Compression: Memory usage</h1>
 <p>What if I change float64 to float16?</p>
-<div id="cell-22" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-19T17:57:32.839500Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-19T17:57:32.839357Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-19T17:57:32.850425Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-19T17:57:32.849781Z&quot;}}" data-execution_count="9">
+<div id="cell-22" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-20T00:33:05.760971Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-20T00:33:05.760832Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-20T00:33:05.771373Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-20T00:33:05.770718Z&quot;}}" data-execution_count="9">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb12"><pre class="sourceCode numberSource python number-lines"><code class="sourceCode python"><span id="cb12-1"><a href="" aria-label="1"></a>dff <span class="op">=</span> df.copy(deep<span class="op">=</span><span class="va">True</span>) <span class="co"># copy the dataframe</span></span>
@@ -842,7 +843,7 @@ memory usage: 524.2 KB</code></pre>
 
 <section id="section" class="title-slide slide level1 center">
 <h1></h1>
-<div id="cell-24" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-19T17:57:32.852032Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-19T17:57:32.851875Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-19T17:57:32.876735Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-19T17:57:32.876120Z&quot;}}" data-execution_count="10">
+<div id="cell-24" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-20T00:33:05.772723Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-20T00:33:05.772588Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-20T00:33:05.794587Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-20T00:33:05.794116Z&quot;}}" data-execution_count="10">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb14"><pre class="sourceCode numberSource python number-lines"><code class="sourceCode python"><span id="cb14-1"><a href="" aria-label="1"></a>dff.describe()</span></code></pre></div>
@@ -1041,7 +1042,7 @@ memory usage: 524.2 KB</code></pre>
 
 <section id="alternative-pre-processing-pipelines" class="title-slide slide level1 center">
 <h1>Alternative pre-processing pipelines</h1>
-<div id="cell-31" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-19T17:57:32.878637Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-19T17:57:32.878486Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-19T17:57:32.895865Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-19T17:57:32.895181Z&quot;}}" data-execution_count="11">
+<div id="cell-31" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-20T00:33:05.796005Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-20T00:33:05.795856Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-20T00:33:05.813329Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-20T00:33:05.812713Z&quot;}}" data-execution_count="11">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb15"><pre class="sourceCode numberSource python number-lines"><code class="sourceCode python"><span id="cb15-1"><a href="" aria-label="1"></a><span class="im">from</span> sklearn.preprocessing <span class="im">import</span> StandardScaler</span>
@@ -1069,7 +1070,7 @@ memory usage: 524.2 KB</code></pre>
 
 <section id="alternative-machine-learning-algorithms" class="title-slide slide level1 center">
 <h1>Alternative machine learning algorithms</h1>
-<div id="cell-33" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-19T17:57:32.897289Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-19T17:57:32.897143Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-19T17:57:32.954468Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-19T17:57:32.953852Z&quot;}}" data-execution_count="12">
+<div id="cell-33" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-20T00:33:05.814696Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-20T00:33:05.814571Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-20T00:33:05.865014Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-20T00:33:05.864481Z&quot;}}" data-execution_count="12">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb16"><pre class="sourceCode numberSource python number-lines"><code class="sourceCode python"><span id="cb16-1"><a href="" aria-label="1"></a><span class="co"># Let's import some machine learning models (here we are not addressing hyper-parameter tuning)</span></span>
@@ -1087,7 +1088,7 @@ memory usage: 524.2 KB</code></pre>
 <section id="train-the-models" class="title-slide slide level1 center">
 <h1>Train the models</h1>
 <p>What are the insights?</p>
-<div id="cell-35" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-19T17:57:32.956022Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-19T17:57:32.955879Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-19T17:57:35.173896Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-19T17:57:35.173097Z&quot;}}" data-outputid="3940b1a7-1d26-40a6-e423-203e3c7cd50f" data-execution_count="13">
+<div id="cell-35" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-20T00:33:05.866405Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-20T00:33:05.866275Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-20T00:33:07.874726Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-20T00:33:07.873956Z&quot;}}" data-outputid="3940b1a7-1d26-40a6-e423-203e3c7cd50f" data-execution_count="13">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb17"><pre class="sourceCode numberSource python number-lines"><code class="sourceCode python"><span id="cb17-1"><a href="" aria-label="1"></a><span class="im">from</span> sklearn.model_selection <span class="im">import</span> cross_val_score</span>
@@ -1117,7 +1118,7 @@ memory usage: 524.2 KB</code></pre>
 
 <section id="creating-and-plotting-the-provenance-graph" class="title-slide slide level1 center">
 <h1>Creating and plotting the provenance graph</h1>
-<div id="cell-39" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-19T17:57:39.107989Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-19T17:57:39.107830Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-19T17:57:39.292529Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-19T17:57:39.291659Z&quot;}}" data-outputid="bbd3f2da-7d24-47b0-b152-1bfce6166bd4" data-execution_count="15">
+<div id="cell-39" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-20T00:33:11.429706Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-20T00:33:11.429540Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-20T00:33:11.597029Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-20T00:33:11.596291Z&quot;}}" data-outputid="bbd3f2da-7d24-47b0-b152-1bfce6166bd4" data-execution_count="15">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb18"><pre class="sourceCode numberSource python number-lines"><code class="sourceCode python"><span id="cb18-1"><a href="" aria-label="1"></a><span class="im">from</span> prov.model <span class="im">import</span> ProvDocument</span>
@@ -1152,7 +1153,7 @@ memory usage: 524.2 KB</code></pre>
 
 <section id="can-you-build-and-track-a-better-model" class="title-slide slide level1 center">
 <h1>Can you build and track a better model?</h1>
-<div id="cell-43" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-19T17:57:39.294587Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-19T17:57:39.294107Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-19T17:57:39.296974Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-19T17:57:39.296273Z&quot;}}" data-execution_count="16">
+<div id="cell-43" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-20T00:33:11.599192Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-20T00:33:11.598670Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-20T00:33:11.601335Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-20T00:33:11.600739Z&quot;}}" data-execution_count="16">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb19"><pre class="sourceCode numberSource python number-lines"><code class="sourceCode python"><span id="cb19-1"><a href="" aria-label="1"></a><span class="co"># Try your sk-learn model here</span></span></code></pre></div>
